@@ -1,0 +1,6 @@
+{
+  "name": "Compass",
+  "description": "An elegant direction-assisting compass app designed under Natural Tones theme, with geolocation updates, compass calibration support, and path-finding help.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
